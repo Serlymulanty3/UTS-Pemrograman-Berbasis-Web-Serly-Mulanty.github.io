@@ -1,0 +1,183 @@
+<!--
+  File: Biodata-Serly-Mulanty.html
+  Petunjuk: Ganti "photo.jpg" dengan file foto kamu (simpan foto di folder yang sama)
+-->
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Biodata - Serly Mulanty</title>
+  <style>
+    :root{
+      --pink-100: #ffe6f0;
+      --pink-200: #ffccdf;
+      --pink-400: #ff7fb3;
+      --pink-600: #ff4f8a;
+      --card:#fff;
+      --glass: rgba(255,255,255,0.6);
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      background: radial-gradient(ellipse at top left, var(--pink-200), var(--pink-100));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .container{
+      width:100%;
+      max-width:920px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.7));
+      border-radius:18px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.12);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:20px;
+      padding:22px;
+    }
+    .left{
+      background: linear-gradient(135deg, rgba(255,255,255,0.35), rgba(255,255,255,0.18));
+      border-radius:12px;
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:12px;
+      text-align:center;
+    }
+    .avatar{
+      width:180px;
+      height:180px;
+      border-radius:50%;
+      overflow:hidden;
+      border:8px solid var(--glass);
+      box-shadow:0 6px 18px rgba(255,127,177,0.18);
+      background:linear-gradient(180deg, #fff, #ffeaf2);
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{font-size:20px;margin:6px 0 0 0;color:var(--pink-600)}
+    p.tag{margin:0;color:#7a2b4b;font-weight:600}
+
+    .right{padding:8px 6px;display:flex;flex-direction:column;gap:12px}
+    .intro{background:linear-gradient(180deg,var(--pink-100),#fff);padding:16px;border-radius:12px}
+    .intro h2{margin:0 0 6px 0;font-size:18px}
+    .intro p{margin:0;color:#5a2b44}
+
+    .info{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .card{background:var(--card);padding:12px;border-radius:10px;box-shadow:0 4px 12px rgba(255,127,177,0.06);}
+    .card h3{margin:0 0 8px 0;color:var(--pink-600);font-size:14px}
+    .card p{margin:0;color:#333;font-weight:600}
+
+    .full{grid-column:1/-1}
+    .emoji{font-size:18px;margin-left:6px}
+
+    .cta{display:flex;gap:10px;align-items:center}
+    .btn{background:var(--pink-400);border:none;color:white;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(255,127,177,0.12)}
+    .btn.ghost{background:transparent;color:var(--pink-600);border:2px solid rgba(255,79,138,0.12)}
+
+    footer{font-size:13px;color:#6b2b3d;opacity:0.9}
+
+    /* responsive */
+    @media (max-width:720px){
+      .container{grid-template-columns:1fr;}
+      .avatar{width:140px;height:140px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <div class="left">
+      <div class="avatar" aria-hidden="false">
+        <!-- GANTI photo.jpg dengan foto kamu -->
+        <img src="foto Serly cantik.jpg" alt="Foto Serly cantik" />
+      </div>
+      <h1>Serly Mulanty <span class="emoji">🧸💗</span></h1>
+      <p class="tag">Mahasiswa Ilmu Komputer — Universitas Muhammadiyah Bangka Belitung</p>
+      <div style="width:100%;display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+        <button class="btn" onclick="downloadHTML()">Unduh Halaman</button>
+        <button class="btn ghost" onclick="toggleTheme()">Toggle Pink Glow</button>
+      </div>
+    </div>
+
+    <div class="right">
+      <section class="intro">
+        <h2>Perkenalkan 👋</h2>
+        <p>Perkenalkan, <strong>Mahasiswa Ilkom yang rajin</strong> — senang belajar, aktif, dan suka hal-hal kreatif. Berikut biodata singkatku <span class="emoji">🎀🌸</span></p>
+      </section>
+
+      <section class="info">
+        <div class="card">
+          <h3>Nama</h3>
+          <p>Serly Mulanty</p>
+        </div>
+
+        <div class="card">
+          <h3>NIM</h3>
+          <p>230741090</p>
+        </div>
+
+        <div class="card">
+          <h3>Tempat / Tanggal Lahir</h3>
+          <p>Pelangas, 03 Desember 2004</p>
+        </div>
+
+        <div class="card">
+          <h3>Agama</h3>
+          <p>Islam</p>
+        </div>
+
+        <div class="card">
+          <h3>Status</h3>
+          <p>Mahasiswa</p>
+        </div>
+
+        <div class="card">
+          <h3>Universitas</h3>
+          <p>Muhammadiyah Bangka Belitung</p>
+        </div>
+
+        <div class="card full">
+          <h3>Kontak</h3>
+          <p>Email: <a href="mailto:serlymulanty@gmail.com">serlymulanty@gmail.com</a> • Telp: 085896199457</p>
+        </div>
+      </section>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px">
+        <footer>Made with ❤️ by Serly — Tema Pink & Cute <span class="emoji">💝🩷</span></footer>
+        <div style="font-size:22px">🐻‍❄️💗🎀</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function downloadHTML(){
+      const html = document.documentElement.outerHTML;
+      const blob = new Blob([html], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Biodata-Serly-Mulanty.html';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function toggleTheme(){
+      document.body.classList.toggle('glow');
+      if(document.body.classList.contains('glow')){
+        document.documentElement.style.setProperty('--pink-200','#ffd6e8');
+        document.documentElement.style.setProperty('--pink-400','#ff6aa6');
+      }else{
+        document.documentElement.style.setProperty('--pink-200','#ffccdf');
+        document.documentElement.style.setProperty('--pink-400','#ff7fb3');
+      }
+    }
+  </script>
+</body>
+</html>
